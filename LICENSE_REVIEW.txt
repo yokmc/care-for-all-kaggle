@@ -1,0 +1,8 @@
+PUBLICATION / LICENSE REVIEW — OWNER APPROVAL REQUIRED
+
+Official Kaggle rules viewed on 2026-12-16:
+https://www.kaggle.com/competitions/petfinder-ai-fur-good/rules
+
+B(4) limits competition data to noncommercial/competition/academic uses and restricts redistribution. B(5) and C(6) require open licensing for submission code; B(5) includes application and data science source, with documentation under CC BY 4.0. B(7) further requires reproducible code and description; C(14) requires rights to submit and grant licenses.
+
+Proposed, pending authorization: MIT for standalone source code and CC BY 4.0 for written documentation. Choose and apply correct license(s), Copyright holder/date, and appropriate attribution when publicly publishing. Review any generated content and dependencies; avoid publishing any proprietary EpionZooCare/EH source, secret or patent-sensitive research. No actual license grant, Kaggle rules acceptance, external upload or publication performed merely by generating this file. This is a checklist, not legal advice.
